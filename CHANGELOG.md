@@ -2,6 +2,11 @@
 
 What changed for people using FluxDM. Developer notes are in `PROJECT_STATE.md`.
 
+## 3.8.4 — 2026-11-28
+- Download videos from public Telegram channel post links using the video engine. Paste or share a link like t.me/channel/123. Private chats and invite links say they need a Telegram login, which FluxDM doesn't support yet.
+- Add window: typing a folder path by hand no longer leaves "Free space unavailable" under Save to while the split line shows the drive's free space (it now checks once you pause typing).
+- Phone speed schedule: a rule with an unlimited (0) limit that does not replace the normal limits now reads "normal" in the rule list, as it behaves, instead of "Unlimited".
+
 ## 3.8.2 — 2026-11-27
 - Torrent details: selected and hovered rows in the Trackers, Peers and Files tables are visible again (they were selected but looked unselected).
 - Split into parts: Refresh link... on any part now puts a fresh link, or a link to the same file on another site, on every unfinished part at once. FluxDM first checks it is the same file (same size, byte ranges, and sample bytes the parts already saved match) and says exactly what happened, for example "New link put on 3 parts (1 resumed)", or why it refused. Add backup link... on a part checks each link the same way and adds only the ones that match. A part stopped by an expired or changed link now says to use Refresh link... and offers it. The same works from a paired device: Refresh link on one part covers the group.

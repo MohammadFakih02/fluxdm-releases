@@ -43,7 +43,7 @@ current Windows 10 (the setup adds it if it's missing).
   **Health** page tells you exactly what went wrong with a one-click fix.
 
 ### Videos and audio
-- YouTube and 1000+ other sites, up to 4K, audio-only MP3/M4A, or whole playlists.
+- YouTube, public Telegram posts and 1000+ other sites, up to 4K, audio-only MP3/M4A, or whole playlists.
 - On Windows, yt-dlp and FFmpeg are fetched from their official releases the first time you need them. Android packages CPython, yt-dlp and QuickJS inside the APK and uses Android MediaMuxer; see [Android engine build and validation notes](tools/android-engine/README.md).
 
 ### Built-in torrent client
