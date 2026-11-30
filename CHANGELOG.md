@@ -2,7 +2,8 @@
 
 What changed for people using FluxDM. Developer notes are in `PROJECT_STATE.md`.
 
-## Unreleased
+## 3.8.5 — 2026-11-30
+- Details banner: switching between downloads no longer flashes the small icon and then the real banner (it waits briefly for the details), and the banner now fades from the previous one instead of cutting.
 - Paired devices on other networks: a paired PC or phone that FluxDM can't find on the network is now also tried over its Tailscale address, and shows online when it answers. The address is learned while both devices are on the same network, so open FluxDM on both once at home. Both devices need this version.
 - Download in parts can now be sent to another paired device (Add window: choose the device, then Split into parts). The device must be online and run this version.
 - Add window: with another device chosen, the free space and "not enough space" notes now show that device's drive, not this PC's, and update when you change the device or its folder.
