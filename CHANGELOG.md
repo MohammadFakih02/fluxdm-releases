@@ -2,6 +2,11 @@
 
 What changed for people using FluxDM. Developer notes are in `PROJECT_STATE.md`.
 
+## Unreleased
+- Paired devices on other networks: a paired PC or phone that FluxDM can't find on the network is now also tried over its Tailscale address, and shows online when it answers. The address is learned while both devices are on the same network, so open FluxDM on both once at home. Both devices need this version.
+- Download in parts can now be sent to another paired device (Add window: choose the device, then Split into parts). The device must be online and run this version.
+- Add window: with another device chosen, the free space and "not enough space" notes now show that device's drive, not this PC's, and update when you change the device or its folder.
+
 ## 3.8.4 — 2026-11-28
 - Download videos from public Telegram channel post links using the video engine. Paste or share a link like t.me/channel/123. Private chats and invite links say they need a Telegram login, which FluxDM doesn't support yet.
 - Add window: typing a folder path by hand no longer leaves "Free space unavailable" under Save to while the split line shows the drive's free space (it now checks once you pause typing).
