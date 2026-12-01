@@ -2,6 +2,12 @@
 
 What changed for people using FluxDM. Developer notes are in `PROJECT_STATE.md`.
 
+## 3.8.6 — 2026-12-01
+- Download in parts on another paired device: choosing to add without starting now really starts nothing there (it used to start the ticked parts anyway), and the speed limit you type in the Add window is sent along (it was always unlimited).
+- Download in parts onto a FAT32 drive (this PC or another device): only the biggest part has to be under 4 GB, so a large file split into parts that each fit is accepted. Before, the whole file's size was refused. A part's own folder is checked too.
+- Paired devices: fixed a rare freeze in the device link where finding a device over its Tailscale address and the online notifications could wait on each other.
+- Details banner: switching quickly between downloads can no longer bring back the previous download's picture.
+
 ## 3.8.5 — 2026-11-30
 - Details banner: switching between downloads no longer flashes the small icon and then the real banner (it waits briefly for the details), and the banner now fades from the previous one instead of cutting.
 - Paired devices on other networks: a paired PC or phone that FluxDM can't find on the network is now also tried over its Tailscale address, and shows online when it answers. The address is learned while both devices are on the same network, so open FluxDM on both once at home. Both devices need this version.
