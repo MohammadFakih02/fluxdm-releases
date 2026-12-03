@@ -2,6 +2,9 @@
 
 What changed for people using FluxDM. Developer notes are in `PROJECT_STATE.md`.
 
+## 3.8.7 — 2026-12-03
+- Join parts: choosing a folder that also holds another file's leftover .parts.json (for example an earlier "name-Compressed.7z.parts.json") no longer says no .parts.json was found; the one named after the parts is used.
+
 ## 3.8.6 — 2026-12-01
 - Download in parts on another paired device: choosing to add without starting now really starts nothing there (it used to start the ticked parts anyway), and the speed limit you type in the Add window is sent along (it was always unlimited).
 - Download in parts onto a FAT32 drive (this PC or another device): only the biggest part has to be under 4 GB, so a large file split into parts that each fit is accepted. Before, the whole file's size was refused. A part's own folder is checked too.
