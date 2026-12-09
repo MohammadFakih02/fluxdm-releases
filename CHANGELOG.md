@@ -2,6 +2,22 @@
 
 What changed for people using FluxDM. Developer notes are in `PROJECT_STATE.md`.
 
+## 3.8.9 — 2026-12-09
+- New standard look for everyone using the dark theme (applied once when updating, Simple mode included; light-theme looks are kept): black background, blue accent, clear glass, stronger window art. Menus, dialogs, Settings and cards now take the window's own hue (the selected download's art over the chosen background) and change with it smoothly.
+- Settings > Appearance > Interface has a new "Standard" choice between Simple and Full: technical details, the extra toolbar and sidebar tools, the status bar's network line and the full right-click menu.
+- Smoother switching between downloads: the accent colour, the window art (two layers cross-fading, also to and from no art), the card art and the card text all fade instead of jumping; the selected card glows once in a new accent. Fixed a double edge and a missing glow on the selected card.
+- Performance: a new Balanced mode keeps every animation and the look, with cheaper accent fades and a pre-blurred window picture. FluxDM notices real lag (slow responses to clicks and keys, slow fades; never at start-up, while resizing or just after waking) and steps to Balanced, then to Low, for that session, with a note offering "Keep effects" (in Arabic too). Low looks finished now: a still accent glow, solid menus, a tinted selected card with a ring, and quick fades for menus and dialogs.
+- Richer, more distinct background colours (dark and light), a new "Dark grey"; Cool grey is now Lavender and Stone is Sage.
+- PC: toolbar buttons are centred, sidebar text shrinks step by step when the sidebar is narrow, and the sort bar fits narrow windows.
+- Torrents: the upload limit for all torrents is 200 KB/s by default (set once for everyone on updating; change it any time).
+- Covers: a name and a picture always come from the same thing (a tool's GitHub release named like a PS5 game ID no longer shows the game's name); sequel numbers are kept ("GTA 6" finds Grand Theft Auto VI, never the series page); a game found by name gets the game stores' wide banners.
+- Browser extension: Edge, Opera and Vivaldi are recognised from their own request when the extension is older than 1.5.2, so they show as working.
+- Phone: the Downloads tab shows the live speed with a progress ring around its icon while downloading (the separate speed bar is gone).
+- Phone: a message at the bottom no longer covers the buttons of a dialog or menu (the update dialog's Update and Later included): it moves to the top while one is open.
+- PC: a browser whose extension is approved shows as Working again (extensions before 1.5.2 were always shown as "Not set up yet").
+- PC: when the list is grouped, the Group picker always shows, even with the list extras hidden.
+- PC: the device list no longer flickers every second and a half, and "More" in the Android app card and the extension cards is a real button.
+
 ## 3.8.8 — 2026-12-08
 - Phone: new look (icon chips, softer glow, sheet/list/tab/press animations on the PC timings) and a Low performance mode under Settings > Appearance > Performance. Filters sit in one rounded strip, bottom tabs and menus have icon chips, a speed strip shows while downloading (the limit or schedule strip stays when one is set), and cards are edged by their state. The sort menu says "reversed" in Arabic too. Pressing a button shows a ripple without shrinking its touch area.
 - PC look: a calmer, more polished window. One family of rounded strips above the list (search, actions, device switcher, sort), coloured icon chips in the sidebar, menus and drop-down lists with icons in the theme's own colour, a status bar with speed chips, button ripples (sized without text templates), hover lifts and softer glows. Settings matches the main window (icon chips, strip search, soft cards) and, with Devices, says much less: short leads, details in tooltips or a More box, no empty gaps between cards. Settings > Appearance > Performance: a low performance mode turns off animations, blur and glow. Pressing a menu's button again closes the menu. Browser extension page: one row per browser with a green dot when it works and a guided, animated setup for Chrome, Edge, Brave, Opera and Vivaldi; the extension folder is refreshed when FluxDM starts, so the extension updates with the app. Start with Windows: switched off in Task Manager now shows as off instead of on.
