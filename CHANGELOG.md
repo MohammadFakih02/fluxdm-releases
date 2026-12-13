@@ -2,6 +2,10 @@
 
 What changed for people using FluxDM. Developer notes are in `PROJECT_STATE.md`.
 
+## 3.9.1 — 2026-12-13
+- PC: switching to a download with a taller banner no longer shows the old picture zoomed in while it fades.
+- Releases: publishing uploads straight to the public releases repo (no private copy).
+
 ## 3.9.0 — 2026-12-13
 - Much less text everywhere on phone and PC: hints, labels and notes are one short line (Arabic too).
 - Devices show a matching icon (phone, laptop or desktop); a laptop now says it is a laptop.
