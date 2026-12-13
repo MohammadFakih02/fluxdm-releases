@@ -2,6 +2,28 @@
 
 What changed for people using FluxDM. Developer notes are in `PROJECT_STATE.md`.
 
+## 3.9.0 — 2026-12-13
+- Much less text everywhere on phone and PC: hints, labels and notes are one short line (Arabic too).
+- Devices show a matching icon (phone, laptop or desktop); a laptop now says it is a laptop.
+- Phone: every menu row has an icon, the device menu and filter strip line up, the filter strip no longer moves up and down, the look and app-icon pickers are clearer, and settings notes sit properly in their cards.
+- Fresh installs have no upload or seeding speed limit.
+- PC, high performance mode: an optional "Grow selected banner" (Settings > Appearance > Performance, off by default) lets the selected download show more of its picture, with the name at the bottom.
+- PC: the big banner above the details shows the whole picture and resizes smoothly when switching downloads; window colours change after the movement, so switching stays smooth on slower PCs.
+- Phone: when nothing is downloading the notification icon no longer looks like a download in progress.
+- PC: switching device or category is animated: the list slides out the way you moved and the new one glides in (sideways for devices, up or down for categories), the selected device pill glides across, and the rest of the window cross-fades; switching to another device no longer flashes an empty list first.
+- PC: after a switch the download rows on screen grow in one after another; notes above the list ease in; Settings cards no longer move under the pointer; row text no longer flickers when an animation ends.
+- PC: the Group menu has icons like the Sort menu; the "Asking … for its downloads" note only shows when a device is slow to answer (it no longer flashes).
+- PC: while another device's list loads, placeholder cards shimmer where the list goes and the sidebar counts shimmer too; the real rows fade in when they arrive (errors show at once).
+- PC: the loading cards no longer cover the Sort / Group bar.
+- Queues: Start on a queue that is already on now puts its paused and failed downloads back in line (before, they waited until paused and resumed one by one, or the queue was stopped and started).
+- PC: "Grow selected banner" is on by default (a choice already saved is kept).
+- PC: switching devices quickly no longer bobs the Sort bar; the device note opens and closes smoothly and is centred.
+- PC: the narrow sidebar no longer shows cut-off counts over its icons.
+- PC: the device note sits with equal space above and below; in a narrow window the controls above the list shrink a step to fit.
+- PC: choose which categories show in the sidebar (Settings > Appearance > Sidebar, or right-click a category > Hide); hidden ones still show under All downloads.
+- Internal: UI tests follow the shorter texts.
+- Settings: the proxy hint again says DHT and UDP trackers connect directly (not through the proxy).
+
 ## 3.8.9 — 2026-12-09
 - New standard look for everyone using the dark theme (applied once when updating, Simple mode included; light-theme looks are kept): black background, blue accent, clear glass, stronger window art. Menus, dialogs, Settings and cards now take the window's own hue (the selected download's art over the chosen background) and change with it smoothly.
 - Settings > Appearance > Interface has a new "Standard" choice between Simple and Full: technical details, the extra toolbar and sidebar tools, the status bar's network line and the full right-click menu.
