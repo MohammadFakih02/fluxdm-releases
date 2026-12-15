@@ -2,6 +2,9 @@
 
 What changed for people using FluxDM. Developer notes are in `PROJECT_STATE.md`.
 
+## 3.9.3 — 2026-12-15
+- Pictures: programs named with "lossless" (Lossless Scaling) are no longer searched as music albums, and an uploader's name after a dash ("Lossless Scaling - Goon Games.zip") no longer stops a match. Downloads that found nothing because of this are looked up once more.
+
 ## 3.9.2 — 2026-12-15
 - Pictures: games named the scene way ("Game.v1.0.1.Group.com.rar") find their cover again; the site and group no longer end up in the title or the search. Downloads that found nothing because of this are looked up once more.
 - Pictures: a new game no store lists yet can take its cover from the page it was downloaded from, when that page is about the game.
