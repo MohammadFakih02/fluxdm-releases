@@ -2,6 +2,20 @@
 
 What changed for people using FluxDM. Developer notes are in `PROJECT_STATE.md`.
 
+## 3.9.2 — 2026-12-15
+- Pictures: games named the scene way ("Game.v1.0.1.Group.com.rar") find their cover again; the site and group no longer end up in the title or the search. Downloads that found nothing because of this are looked up once more.
+- Pictures: a new game no store lists yet can take its cover from the page it was downloaded from, when that page is about the game.
+- Pictures: a game with a clear logo (Steam or Wikipedia) shows that logo as its list icon instead of a cramped cover; games with a proper square icon keep it. Settings > Appearance > Icons can turn this off.
+- Pictures: games known on Steam only by another name (the Japanese store's "PUKEY GODDESS SHOT TRICK" is "Drunken Goddess Reflux") are found.
+- Pictures: remastered editions get their own store icon and wide banner again (God of War III Remastered had the PS3 box cover).
+- PC: black bars built into a game's picture (Cyberpunk 2077, Metal Gear Solid V and others) are cut off the big banner.
+- PC: switching from a taller banner to a shorter one no longer shows a dark strip under the picture; the picture no longer turns sharper in one jump when a switch ends.
+- PC: selecting or unselecting a download with a big picture no longer makes its icon hop.
+- PC: the last download in the list can be scrolled fully into view when it is selected.
+- PC: fast scrolling through a long list is smooth (no stutter or jumps backwards), also while a download with a big picture is selected.
+- Simple and Standard list Games, Video, Music, Programs, Compressed, Documents and Other in the sidebar (Images and Torrents under Other).
+- Settings > Appearance > Sidebar lists every category in every mode; changing one moves to Custom and keeps the switch in view.
+
 ## 3.9.1 — 2026-12-13
 - PC: switching to a download with a taller banner no longer shows the old picture zoomed in while it fades.
 - Releases: publishing uploads straight to the public releases repo (no private copy).
