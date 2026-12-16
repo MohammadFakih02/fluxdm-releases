@@ -2,6 +2,16 @@
 
 What changed for people using FluxDM. Developer notes are in `PROJECT_STATE.md`.
 
+## 3.9.4 — 2026-12-16
+- Settings > Animation speed: pick Off, Very fast, Fast, Normal or Slow separately for menus, windows and dialogs, lists, art, notifications and buttons (PC and phone). Each speed is a row of buttons, not a list. Normal is the old timing.
+- Menus and drop-down lists no longer flash a scrollbar while they open.
+- Choose your look: the Interface choice now offers Standard too, starts on the mode you use, and the Simple label is short. A Custom interface is kept unless you pick another one.
+- Video tools: yt-dlp now updates itself (checked once a day, installed only when no video is downloading or being read). Settings > Videos and audio shows what happened and has a switch to turn it off; a failed video download says when updating may fix it. A failed automatic install is retried the next day, not every half hour. A video tool that fails its safety check is reinstalled by itself, and Settings says so, only when it really was reinstalled.
+- Videos: tall clips (TikTok, Instagram and Facebook reels) get a wide banner with the whole picture in the middle; Telegram videos get a picture; social video names lose the id, "Video by" and trailing hashtags, and the saved file uses that name.
+- Videos: Facebook videos are named from their caption (or the page name), not "Video" or an id; brackets and numbers in real titles are kept.
+- Videos: Threads links are no longer treated as videos (FluxDM's video engine cannot read them).
+- Videos: Reddit links are no longer treated as videos (Reddit now refuses its videos without a signed-in account).
+
 ## 3.9.3 — 2026-12-15
 - Pictures: programs named with "lossless" (Lossless Scaling) are no longer searched as music albums, and an uploader's name after a dash ("Lossless Scaling - Goon Games.zip") no longer stops a match. Downloads that found nothing because of this are looked up once more.
 
