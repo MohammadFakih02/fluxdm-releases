@@ -2,6 +2,21 @@
 
 What changed for people using FluxDM. Developer notes are in `PROJECT_STATE.md`.
 
+## 3.9.5 — 2026-12-16
+- Downloads from sites behind Cloudflare that a browser could fetch but FluxDM got "refused (403)" on (e.g. files05.tchspt.com) now work.
+- A server that refuses extra connections no longer fails the download: FluxDM drops a connection and carries on, and a download that still fails is tried again by itself with fewer connections (4, then 2, then 1). Your connection count comes back on the next start.
+- FluxDM remembers a server that refused extra connections and starts later downloads from it with fewer, for a week.
+- Links that a browser can open but FluxDM got refused on (403/401/429/503, or a web page instead of the file) are retried automatically with browser-like headers, and as a last step looking like the browser that sent the link (Firefox, Chrome, Edge, Safari).
+- A link blocked by a bot check (Cloudflare, Akamai, DDoS-Guard, Sucuri, Imperva, AWS) now says so clearly, and the download's menu offers "Get it through the browser": your browser opens the page and, once you click Download there, FluxDM resumes the same file.
+- Google Drive links (share, view, open and uc) download the file itself, including large files Drive "can't scan for viruses"; a file over Drive's quota says so plainly.
+- Pages that say "your download will start shortly" (a refresh redirect, or one clear file link) are followed to the real file. A real .html download stays itself.
+- A link that expires part-way (GitHub, SourceForge, Microsoft, Hugging Face...) is asked again once, checked to be the same file, and the download carries on instead of showing "Refresh link".
+- A web page served as a file (expired link, login page) is caught instead of being saved as the file.
+- Cookies, logins, API keys and tokens are no longer sent to another site that a download page or redirect leads to.
+- In System proxy mode, hosts on your NO_PROXY list (or the Windows proxy exceptions, and local addresses when "bypass local" is on) now really skip the proxy.
+- A download that stops on an error keeps its saved checksums, so resuming doesn't fetch the last part again.
+- Red buttons (Remove, Delete) and round accent buttons stay readable when the mouse is over them.
+
 ## 3.9.4 — 2026-12-16
 - Settings > Animation speed: pick Off, Very fast, Fast, Normal or Slow separately for menus, windows and dialogs, lists, art, notifications and buttons (PC and phone). Each speed is a row of buttons, not a list. Normal is the old timing.
 - Menus and drop-down lists no longer flash a scrollbar while they open.
