@@ -2,6 +2,16 @@
 
 What changed for people using FluxDM. Developer notes are in `PROJECT_STATE.md`.
 
+## 3.9.7 — 2026-12-18
+- Dragging the name column's edge in the peers and files tables now follows the mouse, including in narrow panes.
+- Resizing columns in wide or narrow panes no longer makes the other columns jump when you let go.
+- Game title logos now work for games matched by Wikipedia name (such as Cyberpunk 2077), and the store lookups use the matched name first; repack names written with "_" for ":" are read correctly.
+- Scene tags like "Crack.Only-group" no longer end up in game titles, and a Steam-matched game shows its Steam name in the header.
+- Games matched outside Steam get the default game title font; Casual/Indie games no longer get the pixel font.
+- Games that Steam has no logo for stay on the plain/genre-font title; logos are looked up again once after the update.
+- Fewer wrong title logos: the "artwork" marker and Wikipedia disambiguation pages are ignored, and names with underscores are read as words.
+- Resizing a column in the details tables now moves the edge exactly where the mouse is: the column next to it gives or takes the space, and the name column stays put. The same holds in the peers, trackers, connections and queue tables, which no longer jump when you let go.
+
 ## 3.9.6 — 2026-12-18
 - Dragging a column edge in the details tables follows the mouse smoothly.
 - Fixed a crash-prone edition-name check on titles with unusual letters, and oversized LaunchBox pages are now cut off while reading.
