@@ -2,6 +2,35 @@
 
 What changed for people using FluxDM. Developer notes are in `PROJECT_STATE.md`.
 
+## 3.9.6 — 2026-12-18
+- Dragging a column edge in the details tables follows the mouse smoothly.
+- Fixed a crash-prone edition-name check on titles with unusual letters, and oversized LaunchBox pages are now cut off while reading.
+- Game logos also show for downloads on your other devices, and changing the Game titles setting looks up logos and fonts right away.
+- Short windows: smaller details banner and a compact row of stat cards so more of the tab shows; table headers stay visible while scrolling; fixed double-click "fit column" saving a broken width.
+- Details tables (Peers, Files, Trackers, Connections): every column gets a comfortable width, the name column stops growing at a sensible size, numbers have room between columns, and a narrow pane scrolls the table sideways instead of overflowing.
+- Peers list in right-to-left languages: the address under each client name lines up with the name.
+- Details tab bar: tabs are a little larger and spread across the row when there is room; on narrow panes it stays one row and scrolls sideways, keeping the selected tab in view.
+- Details tabs only grow when there is spare room; when they do not fit the row scrolls with a soft fade at the clipped edge.
+- Widening the flexible Name column takes space from the following columns in turn (each to its minimum); narrowing gives it back to the next one.
+- Details tables (Files, Trackers, Peers): the flexible Name/Peer column can now be resized (its edge moves the next column); double-click a header edge to fit the column; handles sit on the correct side in Arabic.
+
+- Rename a download: right-click (or the ... menu on the phone) > Rename..., or F2 on the PC. A finished download is renamed on disk; a paused one is renamed with its partial file; one that is downloading says "Pause it first". Names Windows doesn't allow, or ones already in the folder, are refused with the reason.
+- Torrents: rename any file or folder in the Files tab (right-click or F2; long-press on the phone), at any time, like qBittorrent. The torrent stops for a moment, the files move, and it carries on without re-downloading. A torrent's top folder can be renamed there too.
+- The Add window lets you rename a torrent's files and folders (right-click, F2 or double-click a name) and its top folder before adding; they are created with those names. Single-file downloads check the name you type.
+- A game's details header shows its official logo instead of the name when FluxDM has one (wide title logos too); games without a logo get a genre font (Bebas Neue, Cinzel, Orbitron, Russo One, Press Start 2P) for Latin titles. Settings > Appearance > Game titles: Logo, else font / Font / Plain. Genres are read once from Steam's public store page when online art lookup is on.
+- Phone: game titles follow the same Game titles setting as the PC (title logo, else the genre font). Title logos no longer sit on a visible box: just a soft shadow, plus a faint glow only for mostly dark logos. Download cards on the PC use the genre font for game names too.
+- Info hash Copy now says "Copied" (or the real error); the Speed tab stays open when you switch between downloads.
+- Phone: a game's logo now replaces its title text in the download list and the details header (plain text when there is none).
+- Games without a Steam logo (GOG, Epic or Ubisoft repacks) can now get their title logo from GOG when the title matches exactly or with an edition suffix (Ultimate, GOTY, Complete...). LaunchBox (PC games) and libretro-thumbnails (console games) are tried after GOG.
+- The speed graph now has its own "Speed" tab in the download details, so Peers, Trackers, Files and the other tabs use the full width.
+- Trackers that failed during a short outage are retried within 5 minutes at most (it used to grow to an hour), and Reannounce starts a tracker's retry timing over.
+- Torrent details: the Sharing rule and Info hash rows moved from the top of the details into the Options tab (Info hash keeps a Copy button).
+- Windows no longer floods the log with "connection forcibly closed" tracker errors, and UDP trackers no longer lose answers to them.
+- Seeding and idle torrents re-announce to trackers when this PC's network address changes (adapter, tether, Wi-Fi), so incoming peers find you again. Private torrents are re-announced gently (the tracker's minimum wait is kept), and a routine IPv6 privacy-address change doesn't count.
+- Torrents recover by themselves after the internet drops for a moment (DSL resync, Wi-Fi reconnect, new IP): when data starts again FluxDM retries every lost peer and tells the trackers right away, instead of crawling on a few peers.
+- Lost torrent peers are tried again within 2 minutes (was up to 5 minutes).
+- A torrent stuck on only a few peers keeps asking trackers and DHT for more every 5 minutes.
+
 ## 3.9.5 — 2026-12-16
 - Downloads from sites behind Cloudflare that a browser could fetch but FluxDM got "refused (403)" on (e.g. files05.tchspt.com) now work.
 - A server that refuses extra connections no longer fails the download: FluxDM drops a connection and carries on, and a download that still fails is tried again by itself with fewer connections (4, then 2, then 1). Your connection count comes back on the next start.
@@ -1023,3 +1052,5 @@ What changed for people using FluxDM. Developer notes are in `PROJECT_STATE.md`.
 
 See the release notes on GitHub and `PROJECT_STATE.md`.
 
+
+- Fixed rename edge cases (locking, leftover folders, reserved and long names).
